@@ -5595,12 +5595,28 @@
       <Hour name="15:00 - 15:30">
       </Hour>
       <Hour name="15:30 - 16:00">
+        <Activity id="168"></Activity>
+        <Subject name="GNED 05"></Subject>
+        <Activity_Tag name="Lecture"></Activity_Tag>
+        <Room name="TMA 204"></Room>
       </Hour>
       <Hour name="16:00 - 16:30">
+        <Activity id="168"></Activity>
+        <Subject name="GNED 05"></Subject>
+        <Activity_Tag name="Lecture"></Activity_Tag>
+        <Room name="TMA 204"></Room>
       </Hour>
       <Hour name="16:30 - 17:00">
+        <Activity id="168"></Activity>
+        <Subject name="GNED 05"></Subject>
+        <Activity_Tag name="Lecture"></Activity_Tag>
+        <Room name="TMA 204"></Room>
       </Hour>
       <Hour name="17:00 - 17:30">
+        <Activity id="168"></Activity>
+        <Subject name="GNED 05"></Subject>
+        <Activity_Tag name="Lecture"></Activity_Tag>
+        <Room name="TMA 204"></Room>
       </Hour>
       <Hour name="17:30 - 18:00">
       </Hour>
@@ -5949,12 +5965,28 @@
       <Hour name="09:30 - 10:00">
       </Hour>
       <Hour name="10:00 - 10:30">
+        <Activity id="169"></Activity>
+        <Subject name="GNED 05"></Subject>
+        <Activity_Tag name="Lecture"></Activity_Tag>
+        <Room name="TMA 204"></Room>
       </Hour>
       <Hour name="10:30 - 11:00">
+        <Activity id="169"></Activity>
+        <Subject name="GNED 05"></Subject>
+        <Activity_Tag name="Lecture"></Activity_Tag>
+        <Room name="TMA 204"></Room>
       </Hour>
       <Hour name="11:00 - 11:30">
+        <Activity id="169"></Activity>
+        <Subject name="GNED 05"></Subject>
+        <Activity_Tag name="Lecture"></Activity_Tag>
+        <Room name="TMA 204"></Room>
       </Hour>
       <Hour name="11:30 - 12:00">
+        <Activity id="169"></Activity>
+        <Subject name="GNED 05"></Subject>
+        <Activity_Tag name="Lecture"></Activity_Tag>
+        <Room name="TMA 204"></Room>
       </Hour>
       <Hour name="12:00 - 12:30">
       </Hour>
