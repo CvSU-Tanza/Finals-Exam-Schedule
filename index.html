@@ -37,7 +37,7 @@ thead th:nth-child(3){width:19%}
 thead th:nth-child(4){width:23%}
 td:first-child{font-variant-numeric:tabular-nums;font-size:.93rem}
 td:nth-child(2){font-weight:680}
-.tag{display:block;color:var(--muted);font-size:.8rem;font-weight:400}
+.tag,.instructors{display:block;color:var(--muted);font-size:.8rem;font-weight:400}
 tbody tr:hover{background:#f5f8f6}
 .empty{padding:1.25rem;background:#fff;border:1px solid var(--line);border-radius:14px}
 .empty p{margin:.35rem 0 0;color:var(--muted)}
@@ -77,7 +77,7 @@ th,td{padding:.3rem .5rem}
 <main class="wrap">
   <div class="filters">
     <div><label for="section">Section</label><select id="section"><option value="">All sections</option></select></div>
-    <div><label for="search">Search exams</label><input id="search" type="search" placeholder="Subject code, room, or section"></div>
+    <div><label for="search">Search exams</label><input id="search" type="search" placeholder="Subject, instructor, section, or room"></div>
     <button class="print" id="print" type="button">Print schedule</button>
   </div>
   <div class="toolbar">
@@ -133,6 +133,9 @@ function renderDay(day, entries) {
     const subject = row.insertCell();
     subject.textContent = exam.subject;
     if (exam.tag) subject.append(element('span', exam.tag, 'tag'));
+    const instructors = exam.instructors ?? [];
+    const label = instructors.length > 1 ? 'Instructors' : 'Instructor';
+    subject.append(element('span', label + ': ' + (instructors.join(', ') || 'Unlisted'), 'instructors'));
     row.insertCell().textContent = exam.section;
     row.insertCell().textContent = exam.room || 'Unassigned';
   }
@@ -143,7 +146,7 @@ function renderDay(day, entries) {
 function render() {
   const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const matching = exams.filter(exam => {
-    const searchable = [exam.subject, exam.room, exam.section, exam.tag].join(' ').toLowerCase();
+    const searchable = [exam.subject, exam.room, exam.section, exam.tag, ...(exam.instructors ?? [])].join(' ').toLowerCase();
     return (!section.value || section.value === exam.section)
       && (!selectedDay || selectedDay === exam.day)
       && terms.every(term => searchable.includes(term));
